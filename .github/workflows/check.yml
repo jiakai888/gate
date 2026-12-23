@@ -1,6 +1,6 @@
 name: VPN Gate Node Check
 
-# 定时触发由 Cloudflare Worker `gate-scheduler` 负责（UTC :07 / :37）。
+# 定时触发由 Cloudflare Worker `gate-scheduler` 负责（UTC :37，每 3 小时）。
 # 本仓库不使用 GitHub 自带 schedule，避免两个调度器重复触发。
 
 on:
