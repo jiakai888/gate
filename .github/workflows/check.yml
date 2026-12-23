@@ -65,6 +65,7 @@ jobs:
           CHECK_TIMEOUT: ${{ github.event.inputs.timeout || '25' }}
           MAX_CHECK_NODES: ${{ github.event.inputs.max_nodes || '0' }}
           MIN_SUCCESS_RATIO: '0'
+          EDGE_HOSTS: "saas.sin.fan:443,www.mfyx.cn:443,cf.nyanya.moe:443,cf.877774.xyz:443,cdn.204910.best:443,cdn.ctn32.us.kg:443,p.etime.vip:443,cmcc.vvvv.ee:443,hk.cf.3666888.xyz:443,ctsg.cfyx.aliyun.20237737.xyz:443,china-unicom.cname.cloudflare.468123.xyz:443,cf.090227.xyz:443,youxuan.cf.090227.xyz:443,123.cf.090227.xyz:443,xn--4oq269m.cf.090227.xyz:443,bestcf.fxxk.dedyn.io:443,ip.164746.xyz:443,ip.skk.moe:443,v2rayssr.com:443"
           HISTORY_URL: "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/data.json"
           HISTORY_LIMIT: '300'
           MAX_RESIDENTIAL_PER_COUNTRY: '100'
